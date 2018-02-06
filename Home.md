@@ -35,4 +35,4 @@ Telegram group : [与作者搞基的传送门](https://t.me/Ehcobreakwa11)
 
 ## 部署步骤：
 
-点这里: [部署教程](https://github.com/Ehco1996/django-sspanel/wiki/%E9%9D%A2%E6%9D%BF%E9%83%A8%E7%BD%B2)
+点这里: [部署教程](https://github.com/wilia/django-sspanel/wiki/%E9%9D%A2%E6%9D%BF%E9%83%A8%E7%BD%B2)
